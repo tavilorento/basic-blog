@@ -16,7 +16,7 @@
 
 ## Deployment
 
-You will find a `_headers `file located in the `/public` folder. This file handles the Content Security Policy (CSP) and XSS protections mainly for Cloudflare.
+You will find a `_headers` file located in the `/public` folder. This file handles the Content Security Policy (CSP) and XSS protections mainly for Cloudflare.
 
 If you are deploying to Vercel or Netlify, simply move these rules to a `vercel.json` or `netlify.toml` file respectively.
 
@@ -26,7 +26,7 @@ If you are deploying to Vercel or Netlify, simply move these rules to a `vercel.
 
 For forms to work, you must add your Turnstile keys to your `.env` file:
 
-```Bash
+```bash
 PUBLIC_CLOUDINARY_CLOUD_NAME=your_cloud_name_here
 PUBLIC_TURNSTILE_SITE_KEY=0x4AAAAAA...
 ```
@@ -150,7 +150,7 @@ Pass the `ogImage` prop directly into the `<BaseLayout>` component:
 
 Add the image details to the Frontmatter of your Markdown files. The template will automatically use this for the post's social sharing card:
 
-```YAML
+```yaml
 image:
   src: "https://res.cloudinary.com/.../how_to_build_trust.webp"
   alt: "A hand-drawn sketch representing stability with labels: 'Know', 'Like', and 'Trust'."
